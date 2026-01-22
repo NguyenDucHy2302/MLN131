@@ -15,7 +15,7 @@ words: [
   {
     id: 2,
     word: "SOHOA",
-    clue: "Số hóa _____ là bước chuyển hồ sơ giấy sang dạng số",
+    clue: " _____ là bước chuyển hồ sơ giấy sang dạng số",
     answerChar: "H"
   },
   {
@@ -45,7 +45,7 @@ words: [
   {
     id: 7,
     word: "NHANLUC",
-    clue: "Yếu tố con người quyết định thành công chuyển đổi số",
+    clue: "Yếu tố ___ quyết định thành công chuyển đổi số",
     answerChar: "N"
   },
   {
@@ -57,7 +57,7 @@ words: [
   {
     id: 9,
     word: "DATAHOA",
-    clue: "Quá trình khai thác và sử dụng dữ liệu trong quản lý",
+    clue: "Quá trình chuyển đổi thông tin từ dạng vật lý sang định dạng kỹ thuật số",
     answerChar: "A"
   },
   {
@@ -75,7 +75,7 @@ words: [
   {
     id: 12,
     word: "APDUNG",
-    clue: "_____ công nghệ số vào quản lý và phục vụ",
+    clue: "_____ công nghệ số vào dịch vụ công tạo ra Chính phủ số, nâng cao hiệu quả",
     answerChar: "A"
   },
   {
